@@ -4,6 +4,13 @@ Writes one short UTF-8 recipe text (1-500 characters) to
 /output/entry.txt. The recipe uses only ceremonial matcha, water,
 milk, sweetener and ice, all measured in grams, with clear whisking
 and layering steps and one specific temperature tip.
+
+Balance note: the 4g matcha to 60g water ratio is a concentrated
+shot that whisks smooth without lumps, and 180g cold milk is three
+times that shot, so the matcha stays vivid while the milk softens
+its edge. Whisking first, then building ice, milk and syrup in a
+tall glass, then pouring the shot last over a spoon keeps the green
+layer clean on top until the final stir.
 """
 
 import os
@@ -15,8 +22,8 @@ LINES = [
     "180g cold whole milk",
     "12g simple syrup",
     "120g ice",
-    "Sift matcha into a bowl. Add water and whisk fast in a W motion for 20 seconds until smooth and frothy, no lumps.",
-    "Fill a glass with ice, add milk and simple syrup, stir. Slowly pour matcha over the back of a spoon so it layers on top. Stir before drinking.",
+    "Sift matcha into a wide bowl. Add water and whisk fast in a W motion for 20 seconds until smooth and frothy, no lumps.",
+    "Fill a tall glass with ice, add milk and simple syrup, stir once. Slowly pour matcha over the back of a spoon so it layers cleanly on top. Stir before drinking.",
     "Tip: Use 75°C water, never boiling; too-hot water makes matcha bitter.",
 ]
 
