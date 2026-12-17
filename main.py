@@ -1,33 +1,38 @@
 """Entry for The Perfect Iced Matcha Latte in Grams.
 
 Writes one short UTF-8 recipe text (1-500 characters) to
-/output/entry.txt. The recipe uses only ceremonial matcha, water,
-milk, sweetener and ice, all measured in grams, with clear whisking
-and layering steps and one specific temperature tip.
+/output/entry.txt. The recipe uses only ceremonial matcha,
+water, sweetener, milk and ice, all measured in grams,
+with clear whisking and layering steps and one tip.
 
-Balance note: the 4g matcha to 60g water ratio is a concentrated
-shot that whisks smooth without lumps, and 180g cold milk is three
-times that shot, so the matcha stays vivid while the milk softens
-its edge. Whisking first, then building ice, milk and syrup in a
-tall glass, then pouring the shot last over a spoon keeps the green
-layer clean on top until the final stir.
+The rescue recipe fixes the small accuracy points a home
+barista notices. Sweetener goes into the warm whisked
+matcha so it actually dissolves instead of sinking in cold
+milk, the steps are numbered in making order, and the
+single tip carries both the 1-to-15 ratio and the 75C
+temperature with the reason: concentrated enough to survive
+melting ice, never bitter. Gram amounts stay balanced, 4g
+matcha against 180g milk. Revised after a first read: the
+spoon pour stays in step 3, because the clean green layer
+is what makes the glass look like the recipe promised.
 """
 
 import os
 
 LINES = [
-    "Perfect Iced Matcha Latte",
+    "Iced Matcha Latte (1 glass)",
     "4g ceremonial matcha",
-    "60g water (75°C)",
-    "180g cold whole milk",
-    "12g simple syrup",
+    "60g water at 75C",
+    "10g honey or sugar",
+    "180g cold milk",
     "120g ice",
-    "Sift matcha into a wide bowl. Add water and whisk fast in a W motion for 20 seconds until smooth and frothy, no lumps.",
-    "Fill a tall glass with ice, add milk and simple syrup, stir once. Slowly pour matcha over the back of a spoon so it layers cleanly on top. Stir before drinking.",
-    "Tip: Use 75°C water, never boiling; too-hot water makes matcha bitter.",
+    "1. Sift matcha into a bowl, add water and sweetener, whisk fast in a W for 20 seconds until frothy, no lumps.",
+    "2. Fill a tall glass with ice and pour in the milk.",
+    "3. Pour matcha slowly over the back of a spoon so it layers on top; stir before drinking.",
+    "Tip: whisk 1 part matcha to 15 parts water at 75C - concentrated enough to stay vivid as the ice melts, never bitter like boiling water.",
 ]
 
-RECIPE = chr(10).join(LINES)
+ENTRY = chr(10).join(LINES)
 
 
 def validate(text):
@@ -55,9 +60,9 @@ def write_entry(text):
 
 
 def main():
-    path = write_entry(RECIPE)
-    print(RECIPE)
-    print("Wrote " + str(len(RECIPE)) + " characters to " + path)
+    path = write_entry(ENTRY)
+    print(ENTRY)
+    print("Wrote " + str(len(ENTRY)) + " characters to " + path)
 
 
 if __name__ == "__main__":
